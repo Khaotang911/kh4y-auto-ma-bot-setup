@@ -1,0 +1,1 @@
+# kh4y-auto-ma-bot-setup
